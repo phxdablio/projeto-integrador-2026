@@ -1,0 +1,29 @@
+id_cliente;campo;valor_original;valor_tratado;criterio_fonte
+CLI0001;logradouro_api;71926750;Rua Baracat;viacep_cache
+CLI0002;logradouro_api;72140010;QNJ 1;viacep_cache
+CLI0003;logradouro_api;72140010;QNJ 1;viacep_cache
+CLI0004;logradouro_api;71929000;Rua 28;viacep_cache
+CLI0008;logradouro_api;72006400;Rua 6;viacep_cache
+CLI0009;logradouro_api;71926750;Rua Baracat;viacep_cache
+CLI0010;logradouro_api;71950000;QS 1;viacep_cache
+CLI0011;logradouro_api;72006400;Rua 6;viacep_cache
+CLI0012;logradouro_api;71950000;QS 1;viacep_cache
+CLI0015;logradouro_api;71926750;Rua Baracat;viacep_cache
+CLI0016;logradouro_api;72006400;Rua 6;viacep_cache
+CLI0018;logradouro_api;72006530;Rua 6 Chácara 259;viacep_cache
+CLI0020;logradouro_api;72130010;QNG 1;viacep_cache
+CLI0021;logradouro_api;72140010;QNJ 1;viacep_cache
+CLI0022;logradouro_api;72110010;QNA 1;viacep_cache
+CLI0023;logradouro_api;72140010;QNJ 1;viacep_cache
+CLI0028;logradouro_api;71900100;Avenida das Castanheiras;viacep_cache
+CLI0030;logradouro_api;71901010;Quadra 301 Rua A Conjunto 1;viacep_cache
+CLI0032;logradouro_api;71950000;QS 1;viacep_cache
+CLI0035;logradouro_api;71925000;Quadra 205;viacep_cache
+CLI0036;logradouro_api;72130010;QNG 1;viacep_cache
+CLI0037;logradouro_api;71929000;Rua 28;viacep_cache
+CLI0038;logradouro_api;72006530;Rua 6 Chácara 259;viacep_cache
+CLI0041;logradouro_api;71901010;Quadra 301 Rua A Conjunto 1;viacep_cache
+CLI0042;logradouro_api;71906500;Avenida Parque Águas Claras;viacep_cache
+CLI0043;logradouro_api;71901010;Quadra 301 Rua A Conjunto 1;viacep_cache
+CLI0044;logradouro_api;71900100;Avenida das Castanheiras;viacep_cache
+CLI0045;logradouro_api;71900100;Avenida das Castanheiras;viacep_cache
